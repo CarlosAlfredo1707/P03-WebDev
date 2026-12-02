@@ -140,13 +140,13 @@ h2 {
     background-size: cover;
 }
 .about-mision {
-    background-image: url('../imgs/Mision.jpg');
+    background-image: url('../imgs/mision.jpg');
 }
 .about-vision {
-    background-image: url('../imgs/Vision.jpg');
+    background-image: url('../imgs/vision.jpg');
 }
 .about-values {
-    background-image: url('../imgs/Values.jpg');
+    background-image: url('../imgs/values.jpg');
 }
 .testimonials {
     width: 100%;
