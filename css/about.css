@@ -1,0 +1,459 @@
+:root {
+    --font-text: 'Liter', sans-serif;
+    --font-title: 'Momo Trust Display', sans-serif;
+    --Indigo: #2B2D42;
+    --Gray: #626b7a;
+    --Text-Color: #888a8d;
+    --Text-Color02: #f0d4d2;
+    --Lemon: #F8F32B;
+    --White: #FFFAFF;
+    --Black: #000;
+    --Bg: #131316;
+    --Blue: #30BCED;
+    --Dark-gray: #1c1c1d;
+    --Footer: #0b0b0c;
+    --Footer-txt: #9b9b9b;
+    --Graphite: #303036;
+    --Coral: #FC5130;
+    --Coral-bg: #e16b53;
+}
+
+.about-main {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(-65deg, var(--Coral-bg), var(--Coral) 25%, var(--Black) 95%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.about-main-container {
+    position: relative;
+    width: 1200px;
+    height: 550px;
+    border-radius: 10px;
+    border: solid 1px var(--White);
+    box-shadow: 0 20px 50px 20px #4e150a;
+}
+.about-text {
+    width: 100%;
+    height: 100%;
+    padding: 50px;
+    z-index: 20;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.about-text p{
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--Text-Color02);
+}
+h2 {
+    font-size: 25px;
+}
+.about-img {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../imgs/about-main.jpg');
+    background-position: center;
+    background-size: cover;
+    opacity: 0.2;
+    filter: blur(2px);
+    border-radius: 10px;
+}
+.about-main-flex{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+}
+.about-main-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 0 10px 10px 0;
+    background-image: url('../imgs/main-about-img.jpg');
+    opacity: 1;
+    background-position: center;
+    background-size: cover;
+    z-index: 20;
+}
+.about-main-services {
+    width: 200px;
+    border-radius: 15px;
+    border: 1px solid var(--White);
+    padding: 20px;
+    color: var(--White);
+    background-image: linear-gradient(to left, var(--Coral), transparent);
+    text-align: center;
+    margin: 40px auto;
+    transition: 0.1s ease-in;
+}
+.about-main-services:hover {
+    transform: scale(1.05) translateY(-2px);
+    box-shadow: 0px 10px 30px -10px var(--Black);
+}
+
+.about-section {
+    width: 100%;
+    height: 800px;
+    background-color: var(--Bg);
+    align-content: center;
+}
+.about-section-container {
+    width: 80%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin: auto;
+}
+.about-card{
+    width: 100%;
+    height: 90%;
+    padding: 0 0 50px;
+    border: 1px solid var(--Coral);
+    box-shadow: 0px 20px 70px -40px var(--Coral-bg);
+    border-radius: 15px;
+    transition: all 0.2s ease-out;
+}
+.about-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 20px 70px -40px var(--White);
+    border: 1px solid var(--White);
+}
+.about-card h3, .about-card p {
+    padding: 20px 30px;
+    line-height: 1.5;
+}
+.about-card h3 {
+    font-size: 20px;
+    padding-bottom: 0;
+}
+.about-card-img {
+    border-radius: 15px 15px 0 0;
+    height: 100%;
+    height: 200px;
+    background-position: center;
+    background-size: cover;
+}
+.about-mision {
+    background-image: url('../imgs/Mision.jpg');
+}
+.about-vision {
+    background-image: url('../imgs/Vision.jpg');
+}
+.about-values {
+    background-image: url('../imgs/Values.jpg');
+}
+.testimonials {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    padding-top: 100px;
+    text-align: center;
+    background-image: linear-gradient(to bottom, var(--Bg), var(--Coral));
+    z-index: 10;
+}
+.testimonials-bg {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(to bottom, var(--Bg), transparent) ,url('../imgs/testimonials.jpg');
+    background-position: center;
+    background-size: cover;
+    opacity: 0.2;
+    z-index: -10;
+}
+.testimonials h3 {
+    font-size: 25px;
+}
+.about-testimonials {
+    width: 90%;
+    height: 90%;
+    margin: 0 auto;
+    padding: 50px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+.testimonials-card {
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--White);
+    background-color: var();
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    backdrop-filter: blur(5px);
+    background-color: rgba(19, 19, 22, 0.25);
+    box-shadow: 15px 15px 0px 0px var(--Bg);
+    transition: all 0.2s ease-out;
+}
+.testimonials-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 15px 15px 0px 0px var(--White);
+}
+.g-1 {
+    grid-column: 1/2;
+    grid-row: 0;
+}
+.g-2 {
+    grid-column: 2/4;
+    grid-row: 0;
+}
+.g-3 {
+    grid-column: 4/5;
+    grid-row: 1/4;
+}
+.g-4 {
+    grid-column: 1/4;
+}
+.g-5 {
+    grid-column: 1/3;
+}
+.testimonials-img {
+    min-width: 45px;
+    height: 45px;
+    border-radius: 100%;
+    border: 1px solid var(--White);
+}
+.picture-01 {
+    background-image: url('../imgs/P01.jpg');
+    background-position: center;
+    background-size: cover;
+}
+.picture-02 {
+    background-image: url('../imgs/P02.png');
+    background-position: center;
+    background-size: cover;
+}
+.picture-03 {
+    background-image: url('../imgs/P03.png');
+    background-position: center;
+    background-size: cover;
+}
+.picture-04 {
+    background-image: url('../imgs/P04.png');
+    background-position: center;
+    background-size: cover;
+}
+.picture-05 {
+    background-image: url('../imgs/P05.png');
+    background-position: center;
+    background-size: cover;
+}
+.picture-06 {
+    background-image: url('../imgs/P06.png');
+    background-position: center;
+    background-size: cover;
+}
+.picture-07 {
+    background-image: url('../imgs/P07.png');
+    background-position: center;
+    background-size: cover;
+}
+.picture-08 {
+    background-image: url('../imgs/P08.png');
+    background-position: center;
+    background-size: cover;
+}
+.testimonials-heading {
+    width: 100%;
+    height: 50%;
+    padding: 10px;
+    border-bottom: 1px solid;
+    border-image: linear-gradient(to right, transparent 0%, var(--White) 35%, transparent 95%) 1;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+.testimonials-content {
+    text-align: start;
+    width: 100%;
+    height: 100%;
+}
+.testimonials-content p {
+    color: var(--White);
+    line-height: 1.5;
+    font-size: 14px;
+}
+@media(max-width: 768px) {
+    .about-main {
+        padding: 50px 0;
+        max-width: 100vw;
+        height: 100vh;
+    }
+    .about-main-container {
+        width: 90%;
+        height: 90%;
+    }
+    .about-main-container h2, .about-main-container p {
+        padding: 20px;
+    }
+    .about-main-container h2 {
+        padding-bottom: 0;
+    }
+    .about-main-container p {
+        font-size: 12px;
+        padding: 0 20px;
+    }
+    .about-main-flex {
+        flex-direction: column-reverse;
+    }
+    .about-main-img {
+        border-radius: 10px 10px 0 0;
+    }
+    .about-section {
+        height: fit-content;
+    }
+    .about-text {
+        padding:0px;
+    }
+    .about-main-services {
+        width: 80%;
+        font-size: 12px;
+        margin: 20px auto;
+    }
+    .about-section-container {
+        padding-top: 50px;
+        flex-direction: column;
+
+    }
+    .about-testimonials {
+        width: 100%;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(8, fit-content);
+    }
+    .g-1, .g-2, .g-3, .g-4, .g-5, .g-6, .g-7, .g-8 {
+        grid-column: 1/2;
+    }
+    .testimonials {
+        max-height: fit-content;
+    }
+    .testimonials-card {
+        height: fit-content;
+    }
+        p {
+        font-size: 13px;
+    }
+    h2,h3,h4 {
+        font-size: 18px;
+    }
+}
+@media(min-width: 769px) and (max-width: 1024px) {
+    .about-main {
+        padding: 50px 0;
+        max-width: 100vw;
+        height: 100vh;
+    }
+    .about-main-container {
+        width: 90%;
+        height: 90%;
+    }
+    .about-main-container h2, .about-main-container p {
+        padding: 20px;
+    }
+    .about-main-container h2 {
+        padding-bottom: 0;
+    }
+    .about-main-container p {
+        font-size: 13px;
+        padding: 0 20px;
+    }
+    .about-main-flex {
+        flex-direction: column-reverse;
+    }
+    .about-main-img {
+        border-radius: 10px 10px 0 0;
+    }
+    .about-section {
+        height: fit-content;
+    }
+    .about-text {
+        padding:10px;
+    }
+    .about-main-services {
+        width: 30%;
+        font-size: 13px;
+        margin: 30px auto;
+    }
+    .about-section-container {
+        padding-top: 50px;
+        flex-direction: column;
+    }
+    .about-card {
+        width: 80%;
+    }
+    .about-testimonials {
+        width: 100%;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(8, fit-content);
+    }
+    .g-1, .g-2, .g-3, .g-4, .g-5, .g-6, .g-7, .g-8 {
+        grid-column: 1/2;
+    }
+    .testimonials {
+        max-height: fit-content;
+    }
+    .testimonials-card {
+        height: fit-content;
+    }
+        p {
+        font-size: 13px;
+    }
+    h2,h3,h4 {
+        font-size: 20px;
+    }
+}
+@media(min-width: 1025px) and (max-width: 1440px) {
+    .about-main {
+        padding: 50px 0;
+        max-width: 100vw;
+        height: 100vh;
+    }
+    .about-main-container {
+        width: 80%;
+        height: 90%;
+    }
+    .about-main-container h2, .about-main-container p {
+        padding: 20px;
+    }
+    .about-main-container h2 {
+        padding-bottom: 0;
+    }
+    .about-main-container p {
+        font-size: 15px;
+        padding: 0 20px;
+    }
+    .about-section-container {
+        padding: 50px 0 100px;
+        flex-direction: column;
+    }
+    .about-card {
+        width: 70%;
+    }
+    .about-main-flex {
+        flex-direction: row;
+    }
+    .about-main-img {
+        border-radius: 10px 10px 0 0;
+    }
+    .about-section {
+        height: fit-content;
+    }
+    .about-text {
+        padding:10px;
+    }
+    .about-main-services {
+        width: 40%;
+        font-size: 12px;
+        margin: 30px auto;
+    }
+}

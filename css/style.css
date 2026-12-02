@@ -734,7 +734,8 @@ p, span {
     .footer p, .footer a {
         font-size: 1.5rem;
     }
-}
+ }
+ /*
 @media (min-width: 2560px) {
     .nav {
         height: 120px;
@@ -789,4 +790,4 @@ p, span {
     .footer p, .footer a {
         font-size: 1.5rem;
     }
-}
+} */
